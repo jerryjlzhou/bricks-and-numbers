@@ -1,0 +1,10 @@
+"use client";
+
+import { cn } from "@/lib/utils";
+
+export default function Spinner({ className, size = "md" }: { className?: string; size?: "sm" | "md" | "lg" }) {
+  const sizes = { sm: "h-5 w-5", md: "h-8 w-8", lg: "h-12 w-12" };
+  return (
+    <div className={cn("animate-spin rounded-full border-2 border-gray-300 border-t-maroon", sizes[size], className)} />
+  );
+}
